@@ -6,7 +6,7 @@ from sklearn.ensemble import RandomForestClassifier
 
 st.set_page_config(
     page_title="ChurnGuard",
-    page_icon="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.amazon.com%2FCapacity-Shopping-Cart-Groceries-Transport%2Fdp%2FB0B574RF2D&ved=0CBYQjRxqFwoTCMjlioflwZUDFQAAAAAdAAAAABA5&opi=89978449",
+    page_icon="page_iconn.jpg",
     layout="wide"
 )
 
