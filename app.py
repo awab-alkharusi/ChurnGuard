@@ -6,7 +6,7 @@ from sklearn.ensemble import RandomForestClassifier
 
 st.set_page_config(
     page_title="ChurnGuard",
-    page_icon="📊",
+    page_icon="https://www.google.com/url?sa=t&source=web&rct=j&url=https%3A%2F%2Fwww.amazon.com%2FCapacity-Shopping-Cart-Groceries-Transport%2Fdp%2FB0B574RF2D&ved=0CBYQjRxqFwoTCMjlioflwZUDFQAAAAAdAAAAABA5&opi=89978449",
     layout="wide"
 )
 
@@ -23,7 +23,7 @@ def load_models():
 
 lr_model, rf_model, features = load_models()
 
-st.title("📊 ChurnGuard — Customer Churn Prediction")
+st.title("ChurnGuard — Customer Churn Prediction")
 st.markdown("Predict whether a telecom customer is likely to churn using machine learning.")
 st.divider()
 
